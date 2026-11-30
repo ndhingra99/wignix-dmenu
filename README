@@ -1,3 +1,10 @@
+wignix-dmenu
+============
+The launcher of WigNix i586 (ThinkPad 770). dmenu 5.4 with a tracked
+config.h: Terminus 14 px. Packaged as `dmenu` in wignix-packages.
+
+The upstream README follows.
+
 dmenu - dynamic menu
 ====================
 dmenu is an efficient dynamic menu for X.
